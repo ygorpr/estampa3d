@@ -8,7 +8,7 @@ Responder ao dono SEMPRE em português. Seja breve: se não houver nada novo, te
 1. `cd` na pasta do repositório `estampa3d` e trocar para o branch de trabalho:
    `git fetch origin claude/video-transcription-steps-c6pkcc && git checkout claude/video-transcription-steps-c6pkcc && git pull`
 2. Ler SÓ estes arquivos (não ler o resto do repositório):
-   - `pauta/HANDOFF.md` (estado atual, ~1 página)
+   - `pauta/BRIEFING-DO-DIA.md` (estado atual, ~1 página)
    - `.claude/skills/wine-know-video/references/regras-do-dono.md` (só se for disparar trabalho de roteiro/thumb/produção)
 3. Painel: https://claude.ai/artifact/1t32YxYY99HV5bq4DAvcAB (ferramentas `ArtifactData` e `ArtifactComments`).
 
@@ -32,14 +32,14 @@ Responder ao dono SEMPRE em português. Seja breve: se não houver nada novo, te
 Sempre: responder no thread em 1–2 frases e resolver o thread.
 
 ## 2b. O que puxar agora (regras de 10/12/2026, decisão do dono de 09/12)
-Valem na frente de qualquer regra antiga que diga o contrário. Regras gerais completas: `pauta/HANDOFF.md`, seção "Aprendizados e regras de 10/12/2026".
+Valem na frente de qualquer regra antiga que diga o contrário. Regras gerais completas: `pauta/BRIEFING-DO-DIA.md`, seção "Aprendizados e regras de 10/12/2026".
 - **Ordem da fila:** puxar os cartões pelo campo `ordem` do painel, do menor para o maior. Shorts de réveillon primeiro (`ordem` 1–10).
 - **Segurados:** cartão com `vez = "segurado"` ou com o campo `segurado` preenchido NÃO é movido, produzido nem reagendado. Só volta quando o
   dono apertar "Reativar" na faixa "Segurados" do painel (logo abaixo de "Recusados"). A ronda nunca reativa sozinha.
 - **#83 colher no espumante:** recusado pelo dono (09/12). Nunca volta à fila.
 - **Série "Vinhos de Cinema":** agora só roda o #115, com roteiro reescrito (campo `reescrita` no cartão). Os outros cartões de cinema ficam
   segurados até o #115 passar de ~400 views em 7 dias.
-- **Longos:** 2 por semana, escolhidos pela busca (dúvida de mesa ou de compra). "Juntando" (campo `juntando` nos cartões) = roteiro NOVO em
+- **Longos:** 4 por semana a partir de 17/12: 2 do backlog pronto + 2 novos escolhidos pela busca (datas no Calendário, status planejado; juntando com ~8 min como teste) (dúvida de mesa ou de compra). "Juntando" (campo `juntando` nos cartões) = roteiro NOVO em
   volta de UMA pergunta de busca, usando só os fatos dos roteiros juntados; uma abertura, capítulos com transição, voz e cenas novas.
   Nunca colar trechos de vídeos prontos.
 - **Rodrigo NÃO reagenda** longo que já está agendado no Studio sem o ok do dono.
@@ -58,7 +58,7 @@ Valem na frente de qualquer regra antiga que diga o contrário. Regras gerais co
 
 ### Por funcionário
 - **Sofia (pauta):** propor tema de Short só de objeto/ritual de casa com surpresa ou história com ação; nada de marca, pessoa, lugar ou uva
-  como tema. Tema de longo vem da busca (bola de neve), 2 por semana. Conferir a busca antes de fechar título de longo.
+  como tema. Tema de longo novo vem da busca (bola de neve), 2 por semana (mais 2 do backlog pronto). Conferir a busca antes de fechar título de longo.
 - **Rafael (roteiro):** Short até 35 s; fala 1 = a resposta surpreendente, com o objeto na mão; sem "Mas…", sem lista de nomes, no máximo
   1 nome por fala. Longo juntando = roteiro novo de uma pergunta só, nunca colagem.
 - **Caio (checagem):** além dos fatos, reprovar Short acima de 35 s, abertura sem a resposta em 5 s, lista de nomes ou tema de
@@ -102,7 +102,7 @@ Cada um da equipe com: `fazendo` [{txt, pct, eta}] e `fila` [{txt, pct:0, bloque
 Ninguém fica só com "Último trabalho": sempre dizer o que faz ou o que espera. `atualizado` = agora (UTC ISO).
 
 ## 6. Fechar a ronda
-- Se gerou trabalho ou mudou algo: atualizar `pauta/HANDOFF.md` (seção "Situação agora", 5–10 linhas), commit + push.
+- Se gerou trabalho ou mudou algo: atualizar `pauta/BRIEFING-DO-DIA.md` (seção "Situação agora", 5–10 linhas), commit + push.
 - Mensagem final ao dono: no máximo 5 linhas. Só chamar o dono para crédito, acesso ou decisão.
 
 ## 7. Arquivar a própria sessão (ordem do dono, 25/11)
@@ -111,4 +111,4 @@ agentes que você disparou já terminados e com o resultado no painel):
 1. `set_session_tags` na própria sessão (id via `get_session` sem argumento) com a tag `wine-know-ronda`.
 2. Escreva a mensagem final (no máximo 5 linhas).
 3. Por último, `archive_session` com o id da própria sessão. A sessão continua guardada (Arquivadas), só sai da lista principal.
-Se algum agente ainda estiver rodando, NÃO arquive: anote no HANDOFF e deixe a próxima ronda conferir.
+Se algum agente ainda estiver rodando, NÃO arquive: anote no Briefing do dia e deixe a próxima ronda conferir.

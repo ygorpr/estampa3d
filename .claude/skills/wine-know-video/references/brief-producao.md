@@ -25,6 +25,6 @@ O quadro 0 é a thumb idêntica, mas já no 1º segundo o Sommelier faz um gesto
 Também: se o dono escreveu um pedido junto com a escolha da thumb, ele está no campo "pedido" do painel e é OBRIGATÓRIO.
 
 ## Regras de 10/12/2026 (decisão do dono, 09/12) — valem na frente das antigas
-Regras gerais e teste de horário: `pauta/HANDOFF.md` e `references/ronda.md` (seção 2b).
+Regras gerais e teste de horário: `pauta/BRIEFING-DO-DIA.md` e `references/ronda.md` (seção 2b).
 - **Otávio (produção):** cortar o Short para no máximo 35 s; o objeto aparece no 1º segundo. Os Shorts de réveillon saem primeiro.
 - **Helena (thumbs/1º quadro):** o 1º quadro do Short é o Sommelier com o objeto do título, legível sem som.

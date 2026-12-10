@@ -204,4 +204,4 @@ Consolidado de meses de conversa. Cada item é um pedido ou uma correção real 
 - Cada ronda roda numa sessão NOVA (não nesta conversa longa) e com modelo mais barato; passo a passo em `references/ronda.md`.
 - Uma sessão só cuida do painel (a ronda agendada). A sessão com o Chrome só sobe vídeos no Studio quando o dono pedir.
 - Agentes de roteiro, checagem, textos e thumbs com modelo "sonnet"; produção com o padrão. Trabalho em LOTE (vários roteiros num agente só).
-- Conversa já resumida uma vez ou muito longa → habilidade `nova-sessao` (HANDOFF + sessão nova). Não dá para medir 70% exato; usar esses sinais.
+- Conversa já resumida uma vez ou muito longa → habilidade `nova-sessao` (Briefing do dia + sessão nova). Não dá para medir 70% exato; usar esses sinais.

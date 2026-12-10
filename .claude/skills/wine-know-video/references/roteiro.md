@@ -27,6 +27,6 @@
 Mostre o roteiro ao usuário só se ele pediu para revisar; senão siga (gerar voz gasta crédito do ElevenLabs, então releia as frases uma vez).
 
 ## Regras de 10/12/2026 (decisão do dono, 09/12) — valem na frente das antigas
-Regras gerais e teste de horário: `pauta/HANDOFF.md` e `references/ronda.md` (seção 2b).
+Regras gerais e teste de horário: `pauta/BRIEFING-DO-DIA.md` e `references/ronda.md` (seção 2b).
 - **Rafael (roteiro):** Short até 35 s; fala 1 = a resposta surpreendente, com o objeto na mão; sem "Mas…", sem lista de nomes, no máximo
   1 nome por fala. Longo juntando = roteiro novo de uma pergunta só, nunca colagem.

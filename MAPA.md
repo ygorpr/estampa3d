@@ -1,10 +1,10 @@
 # Mapa do repositório (Wine Know – Dark Divino)
 
-Leia nesta ordem numa sessão nova: `CLAUDE.md` → `pauta/HANDOFF.md` → só o que o HANDOFF mandar.
+Leia nesta ordem numa sessão nova: `CLAUDE.md` → `pauta/BRIEFING-DO-DIA.md` → só o que o Briefing do dia mandar.
 
 | Pasta | O que tem |
 |---|---|
-| `pauta/HANDOFF.md` | **Estado atual e próximo passo** (sempre atualizado ao trocar de sessão) |
+| `pauta/BRIEFING-DO-DIA.md` | **Estado atual e próximo passo** (sempre atualizado ao trocar de sessão) |
 | `pauta/STATUS.md` | Situação de cada vídeo |
 | `pauta/NN-tema/` | Um vídeo por pasta: `pesquisa.md`, `roteiro.md`, `pronuncia.json`, `painel.json`, `youtube.md`, `producao/`, `thumbs/` |
 | `pauta/_temas-e-pesquisas/` | Pesquisas de temas, listas de curiosidades, em alta, checagens antigas |
