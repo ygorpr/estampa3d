@@ -27,3 +27,10 @@ Evite: blogs de loja, sites de receita, agregadores, IA, fóruns — no máximo 
   mito × verdade e curiosidades que quase ninguém sabe. Ver exemplos em `regras-do-dono.md` §3.
 - Pronúncia de todo nome estrangeiro conferida em dicionário (IPA) e posta na tabela do roteiro + `vo/pronuncia.json`.
 - Fato sem fonte boa: tirar do roteiro e avisar. Divergência: "a explicação mais aceita".
+
+## Regras de 10/12/2026 (decisão do dono, 09/12) — valem na frente das antigas
+Regras gerais e teste de horário: `pauta/HANDOFF.md` e `references/ronda.md` (seção 2b).
+- **Sofia (pauta):** propor tema de Short só de objeto/ritual de casa com surpresa ou história com ação; nada de marca, pessoa, lugar ou uva
+  como tema. Tema de longo vem da busca (bola de neve), 2 por semana. Conferir a busca antes de fechar título de longo.
+- **Caio (checagem):** além dos fatos, reprovar Short acima de 35 s, abertura sem a resposta em 5 s, lista de nomes ou tema de
+  marca/pessoa/lugar/uva.

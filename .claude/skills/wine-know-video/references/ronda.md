@@ -31,6 +31,49 @@ Responder ao dono SEMPRE em português. Seja breve: se não houver nada novo, te
 | "Já resolvi" no card de alguém | conferir se o bloqueio sumiu; se sumiu, limpar `esperando` e retomar. |
 Sempre: responder no thread em 1–2 frases e resolver o thread.
 
+## 2b. O que puxar agora (regras de 10/12/2026, decisão do dono de 09/12)
+Valem na frente de qualquer regra antiga que diga o contrário. Regras gerais completas: `pauta/HANDOFF.md`, seção "Aprendizados e regras de 10/12/2026".
+- **Ordem da fila:** puxar os cartões pelo campo `ordem` do painel, do menor para o maior. Shorts de réveillon primeiro (`ordem` 1–10).
+- **Segurados:** cartão com `vez = "segurado"` ou com o campo `segurado` NÃO é movido, produzido nem reagendado. Só volta quando o dono
+  reativar na área "Segurados" do painel (ou a condição de reativar escrita no cartão acontecer).
+- **#83 colher no espumante:** recusado pelo dono (09/12). Nunca volta à fila.
+- **Série "Vinhos de Cinema":** agora só roda o #115, com roteiro reescrito (campo `reescrita` no cartão). Os outros cartões de cinema ficam
+  segurados até o #115 passar de ~400 views em 7 dias.
+- **Longos:** 2 por semana, escolhidos pela busca (dúvida de mesa ou de compra). "Juntando" (campo `juntando` nos cartões) = roteiro NOVO em
+  volta de UMA pergunta de busca, usando só os fatos dos roteiros juntados; uma abertura, capítulos com transição, voz e cenas novas.
+  Nunca colar trechos de vídeos prontos.
+- **Rodrigo NÃO reagenda** longo que já está agendado no Studio sem o ok do dono.
+- Short até 35 s; título "A origem/A verdade sobre <objeto>" + 2 ou 3 hashtags; 2 a 3 Shorts por dia.
+
+### Teste de horário (14 dias, começa no 1º dia com 3 Shorts no ar)
+- Todo Short do teste sai com o título no padrão novo, para só o horário mudar.
+- 21h todo dia: base de comparação. Os outros 2 Shorts do dia giram entre 7h, 12h, 18h e 23h (cada horário ~7 vezes).
+- Pelo menos 3 h entre Shorts; nunca 2 do mesmo tema no mesmo dia; Short de longo pelo menos 1 h depois do longo (C-WK-062).
+- Qual vai às 21h: rodízio, sem escolher o mais forte. Exceção: Short com data (réveillon, ceia) vai no melhor horário do dia dele.
+- Medida: views engajadas em 48 h de cada Short ÷ as do Short das 21h do mesmo dia.
+- Decisão: um horário ganha se bater o das 21h em pelo menos 5 das 7 vezes. A Marina confere também o gráfico de público online do Studio.
+- **A Marina relata o resultado ao dono depois dos 14 dias** (qual horário ganhou, 5 de 7). A ronda confere se o relato saiu.
+- Depois do teste, o melhor horário fica com o Short de maior nota: objeto/ritual de casa com surpresa 2, tema com data 2, tema que aparece
+  na busca 1, até 35 s 1.
+
+### Por funcionário
+- **Sofia (pauta):** propor tema de Short só de objeto/ritual de casa com surpresa ou história com ação; nada de marca, pessoa, lugar ou uva
+  como tema. Tema de longo vem da busca (bola de neve), 2 por semana. Conferir a busca antes de fechar título de longo.
+- **Rafael (roteiro):** Short até 35 s; fala 1 = a resposta surpreendente, com o objeto na mão; sem "Mas…", sem lista de nomes, no máximo
+  1 nome por fala. Longo juntando = roteiro novo de uma pergunta só, nunca colagem.
+- **Caio (checagem):** além dos fatos, reprovar Short acima de 35 s, abertura sem a resposta em 5 s, lista de nomes ou tema de
+  marca/pessoa/lugar/uva.
+- **Helena (thumbs/1º quadro):** o 1º quadro do Short é o Sommelier com o objeto do título, legível sem som.
+- **Otávio (produção):** cortar o Short para no máximo 35 s; o objeto aparece no 1º segundo. Os Shorts de réveillon saem primeiro.
+- **Larissa (textos do YouTube):** título de Short "A origem/A verdade sobre <objeto>" + 2 ou 3 hashtags; o mesmo padrão em todos os Shorts
+  do teste de horário.
+- **Rodrigo (Studio):** agendar 2 a 3 Shorts por dia na grade do teste de horário; 3 h entre Shorts; nada de 2 do mesmo tema no dia; Short
+  de longo 1 h depois do longo; #91 sai antes do #100. NÃO mexer nos longos já agendados sem o ok do dono.
+- **Marina (análise):** medir views engajadas em 48 h por Short e a razão contra o das 21h do dia; ao fim dos 14 dias, dizer qual horário
+  ganhou (5 de 7); conferir o gráfico de público online.
+- **Beatriz (ronda):** puxar a fila pela ordem do painel (campo ordem; Shorts de réveillon primeiro); não mexer em item segurado
+  (vez = "segurado"), que só volta quando o dono pedir ou a condição de reativar acontecer.
+
 ## 3. Trabalho em LOTE (regra de economia)
 - Juntar tudo da mesma etapa num agente só: 1 agente para TODOS os roteiros liberados (até 4 por agente), 1 para todas as thumbs,
   1 por vídeo em produção (produção é pesada).
@@ -51,11 +94,11 @@ Sempre: responder no thread em 1–2 frases e resolver o thread.
 - Não publicar o código do painel (Artifact publish) na ronda. Só se o dono pedir mudança no painel; aí ler a versão viva antes e rodar
   `node <repo>/.claude/skills/wine-know-video/scripts/testar_painel.js <repo>/painel/esteira.html` → tem que dar OK.
 - Nada vai ao ar no YouTube sem o dono publicar/agendar no Studio. Subir no Studio é com a sessão que tem o Chrome (Rodrigo).
-- Equipe máxima de 8: Beatriz, Sofia, Rafael, Caio, Helena, Otávio, Larissa, Rodrigo. Não criar cargo.
+- Equipe: Beatriz, Sofia, Rafael, Caio, Helena, Otávio, Larissa, Rodrigo e Marina (análise). Não criar outro cargo. (trocado em 10/12/2026 pela decisão do dono)
 - Pauta com menos de 10 temas → Sofia repõe 10 (pesquisa leve: busca na web, sem abrir 50 páginas).
 
 ## 5. Atualizar a equipe (`equipe/agora`, com if_version)
-Cada um dos 8 com: `fazendo` [{txt, pct, eta}] e `fila` [{txt, pct:0, bloqueio:"esperando você" | "esperando <quem/o quê>"}] e `nota` curta.
+Cada um da equipe com: `fazendo` [{txt, pct, eta}] e `fila` [{txt, pct:0, bloqueio:"esperando você" | "esperando <quem/o quê>"}] e `nota` curta.
 Ninguém fica só com "Último trabalho": sempre dizer o que faz ou o que espera. `atualizado` = agora (UTC ISO).
 
 ## 6. Fechar a ronda
