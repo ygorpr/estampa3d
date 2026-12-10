@@ -34,8 +34,8 @@ Sempre: responder no thread em 1–2 frases e resolver o thread.
 ## 2b. O que puxar agora (regras de 10/12/2026, decisão do dono de 09/12)
 Valem na frente de qualquer regra antiga que diga o contrário. Regras gerais completas: `pauta/HANDOFF.md`, seção "Aprendizados e regras de 10/12/2026".
 - **Ordem da fila:** puxar os cartões pelo campo `ordem` do painel, do menor para o maior. Shorts de réveillon primeiro (`ordem` 1–10).
-- **Segurados:** cartão com `vez = "segurado"` ou com o campo `segurado` NÃO é movido, produzido nem reagendado. Só volta quando o dono
-  reativar na área "Segurados" do painel (ou a condição de reativar escrita no cartão acontecer).
+- **Segurados:** cartão com `vez = "segurado"` ou com o campo `segurado` preenchido NÃO é movido, produzido nem reagendado. Só volta quando o
+  dono apertar "Reativar" na faixa "Segurados" do painel (logo abaixo de "Recusados"). A ronda nunca reativa sozinha.
 - **#83 colher no espumante:** recusado pelo dono (09/12). Nunca volta à fila.
 - **Série "Vinhos de Cinema":** agora só roda o #115, com roteiro reescrito (campo `reescrita` no cartão). Os outros cartões de cinema ficam
   segurados até o #115 passar de ~400 views em 7 dias.
